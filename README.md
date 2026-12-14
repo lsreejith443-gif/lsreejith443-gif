@@ -19,8 +19,9 @@ I build interactive web projects, experiment with AI that runs in the browser, a
 
 | Project | What you can try | Links |
 | --- | --- | --- |
-| **Mritha Study Room** | A browser-based tutor that reveals equations and sketches step by step. Includes a voice chat and an engineering whiteboard with worked calculations. | [Study Room](https://lsreejith443-gif.github.io/mritha-voice-chat/study/) · [Whiteboard](https://lsreejith443-gif.github.io/mritha-voice-chat/whiteboard/) · [Source](https://github.com/lsreejith443-gif/mritha-voice-chat) |
+| **Mritha Voice Chat** | A voice-only AI assistant with on-device replies, spoken playback, and browser-local conversation history. | [Voice chat](https://lsreejith443-gif.github.io/mritha-voice-chat/) · [Case study](https://lsreejith443-gif.github.io/projects/mritha.html) · [Source](https://github.com/lsreejith443-gif/mritha-voice-chat) |
 | **Virtual Try-On** | A web experiment for previewing clothing with a photo and adjusting how it fits. | [Demo](https://lsreejith443-gif.github.io/virtual-try-on/) · [Source](https://github.com/lsreejith443-gif/virtual-try-on) |
+| **Ruby Reverie** | A small interactive story. Tap the glass rose to reveal a letter. | [Demo](https://lsreejith443-gif.github.io/ROSELOVE/) · [Source](https://github.com/lsreejith443-gif/ROSELOVE) |
 | **Web Workshop** | My portfolio brings together project demos, documented Python exercises, and an interactive linear regression example. | [Portfolio](https://lsreejith443-gif.github.io/) · [Source](https://github.com/lsreejith443-gif/lsreejith443-gif.github.io) |
 
 ## Tools I use

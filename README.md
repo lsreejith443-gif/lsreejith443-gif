@@ -1,7 +1,7 @@
 ![Sreejith L · Computer Science · AI and Machine Learning · Mangalam College of Engineering](assets/sreejith.svg)
 
 <p align="center">
-  <a href="https://lsreejith443-gif.github.io/"><strong>Portfolio ↗</strong></a>　 ·　 <a href="https://www.linkedin.com/in/sreejith-l-b655a9426/"><strong>LinkedIn ↗</strong></a>　 ·　 <a href="#projects"><strong>Projects ↓</strong></a>
+  <a href="https://lsreejith443-gif.github.io/"><strong>Portfolio ↗</strong></a>　 ·　 <a href="https://www.linkedin.com/in/sreejith-l-b655a9426/"><strong>LinkedIn ↗</strong></a>　 ·　 <a href="#user-content-projects"><strong>Projects ↓</strong></a>
 </p>
 
 ![I study computer science at Mangalam College of Engineering and build browser AI projects with Qwen, segmentation and Python.](assets/about.svg)

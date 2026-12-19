@@ -6,7 +6,7 @@
 
 ![My goal is to become an AI/ML engineer. I study computer science, build Mritha, and explore linear regression with Python.](assets/about.svg)
 
-![Python, NumPy, pandas, PyTorch, ONNX Runtime, JavaScript, HTML and CSS](assets/stack.svg)
+![AI and data tools include PyTorch, Qwen, ONNX Runtime, NumPy and pandas. Languages and web technologies include Python, Rust, JavaScript, HTML and CSS.](assets/stack.svg)
 
 ## Projects
 

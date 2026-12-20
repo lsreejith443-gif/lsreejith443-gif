@@ -17,4 +17,4 @@
 | **Ruby Reverie** | A small interactive story. Tap the glass rose to reveal a letter. | [Demo](https://lsreejith443-gif.github.io/ROSELOVE/) · [Source](https://github.com/lsreejith443-gif/ROSELOVE) |
 | **Web Workshop** | My portfolio brings together project demos, documented Python exercises, and an interactive linear regression example. | [Portfolio](https://lsreejith443-gif.github.io/) · [Source](https://github.com/lsreejith443-gif/lsreejith443-gif.github.io) |
 
-[![GitHub contribution snapshot, December 2025 to December 2026. View live contributions.](assets/activity.svg)](https://github.com/lsreejith443-gif#js-contribution-activity)
+[![GitHub contributions over the past year. View live activity.](assets/activity.svg)](https://github.com/lsreejith443-gif#js-contribution-activity)

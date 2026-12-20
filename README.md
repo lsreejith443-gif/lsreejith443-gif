@@ -13,7 +13,7 @@
 | Project | What you can try | Links |
 | --- | --- | --- |
 | **Mritha Voice Chat** | A voice-only AI assistant with on-device replies, spoken playback, and browser-local conversation history. | [Voice chat](https://lsreejith443-gif.github.io/mritha-voice-chat/) · [Case study](https://lsreejith443-gif.github.io/projects/mritha.html) · [Source](https://github.com/lsreejith443-gif/mritha-voice-chat) |
-| **Virtual Try-On** | Use segmentation to preview clothing on a photo and adjust the fit. | [Demo](https://lsreejith443-gif.github.io/virtual-try-on/) · [Source](https://github.com/lsreejith443-gif/virtual-try-on) |
+| **Virtual Try-On 2.0 Alpha** | Try a dress or top on live video with body tracking, adjustable garment edges and PNG snapshots. | [Demo](https://lsreejith443-gif.github.io/virtual-try-on/) · [Case study](https://lsreejith443-gif.github.io/projects/virtual-try-on.html) · [Source](https://github.com/lsreejith443-gif/virtual-try-on) |
 | **Ruby Reverie** | A small interactive story. Tap the glass rose to reveal a letter. | [Demo](https://lsreejith443-gif.github.io/ROSELOVE/) · [Source](https://github.com/lsreejith443-gif/ROSELOVE) |
 | **Web Workshop** | My portfolio brings together project demos, documented Python exercises, and an interactive linear regression example. | [Portfolio](https://lsreejith443-gif.github.io/) · [Source](https://github.com/lsreejith443-gif/lsreejith443-gif.github.io) |
 

@@ -6,7 +6,7 @@
 
 ![My goal is to become an AI/ML engineer. I study computer science, build Mritha, and explore linear regression with Python.](assets/about.svg)
 
-![PyTorch, Qwen, ONNX, NumPy, pandas, Hugging Face · Python, Rust, JavaScript, HTML, CSS, Docker · Codex, Claude Code, Antigravity](assets/stack.svg)
+![PyTorch, Qwen, ONNX, NumPy, pandas, Hugging Face · Python, Rust, JavaScript, HTML, CSS, Docker, AWS · Codex, Claude Code, Antigravity](assets/stack.svg)
 
 ## Projects
 

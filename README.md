@@ -1,4 +1,4 @@
-![Sreejith L · Computer Science · AI and Machine Learning · Mangalam College of Engineering](assets/sreejith.svg)
+![Sreejith L · Computer Science  /  AI &#38; Machine Learning · Mangalam College of Engineering](assets/sreejith.svg)
 
 <p align="center">
   <a href="https://lsreejith443-gif.github.io/"><strong>Portfolio ↗</strong></a>　 ·　 <a href="https://www.linkedin.com/in/sreejith-l-b655a9426/"><strong>LinkedIn ↗</strong></a>　 ·　 <a href="#user-content-projects"><strong>Projects ↓</strong></a>
@@ -6,7 +6,7 @@
 
 ![My goal is to become an AI/ML engineer. I study computer science, build Mritha, and explore linear regression with Python.](assets/about.svg)
 
-![AI and data tools include PyTorch, Qwen, ONNX Runtime, NumPy and pandas. Languages and web technologies include Python, Rust, JavaScript, HTML and CSS. Coding tools include Codex and Claude Code.](assets/stack.svg)
+![PyTorch, Qwen, ONNX, NumPy, pandas, Hugging Face · Python, Rust, JavaScript, HTML, CSS, Docker · Codex, Claude Code, Antigravity](assets/stack.svg)
 
 ## Projects
 

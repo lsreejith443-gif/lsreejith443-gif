@@ -12,6 +12,7 @@
 
 | Project | What you can try | Links |
 | --- | --- | --- |
+| **Kaaval 6.0** | Check English, Malayalam and Hindi messages for scams. Scan a QR code to see who would receive a UPI payment, or inspect a suspicious link using the Python backend. | [Demo](https://lsreejith443-gif.github.io/kaaval/) &middot; [Case study](https://lsreejith443-gif.github.io/projects/kaaval.html) &middot; [Source](https://github.com/lsreejith443-gif/kaaval) |
 | **StudyPlan AI** | Prioritize assignments, track deadlines and generate study guides with Qwen in your browser. | [Live app](https://lsreejith443-gif.github.io/studyplan-ai-wasm/) · [Case study](https://lsreejith443-gif.github.io/projects/studyplan.html) · [Source](https://github.com/lsreejith443-gif/studyplan-ai-wasm) |
 | **Mritha Voice Chat** | Talk to Gemma 4 on Cloudflare or run Qwen in your browser. No sign-in or session timer. | [Voice chat](https://mritha-voice.sreejithlekshmanan2008.workers.dev/) · [Case study](https://lsreejith443-gif.github.io/projects/mritha.html) · [Source](https://github.com/lsreejith443-gif/mritha-voice-chat) |
 | **Virtual Try-On 3.0 Beta** | Extract a dress or top from a photo, even when someone is wearing it, and try it on with live pose tracking. | [Demo](https://lsreejith443-gif.github.io/virtual-try-on-3.0-beta/) · [Case study](https://lsreejith443-gif.github.io/projects/virtual-try-on.html) · [Source](https://github.com/lsreejith443-gif/virtual-try-on-3.0-beta) |
